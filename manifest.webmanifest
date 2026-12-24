@@ -1,0 +1,43 @@
+{
+  "name": "공주 산책",
+  "short_name": "공주 산책",
+  "description": "충남 공주 구도심과 신관동·금강교를 실제 지도·고도 자료 위에서 걸어 다니는 3D 산책 시뮬레이션 (오프라인 지원)",
+  "lang": "ko",
+  "dir": "ltr",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#a9d6ee",
+  "theme_color": "#0b7f7c",
+  "categories": [
+    "games",
+    "travel"
+  ],
+  "icons": [
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-192-maskable.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "icons/icon-512-maskable.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
